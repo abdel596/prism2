@@ -54,7 +54,7 @@ public final class Sky {
                 || Config.AURORA.enabled || Config.METEORS.enabled || Config.GALAXY.enabled || Config.PLANET.enabled;
         if (!any) return;
 
-        double radius = Math.max(96, client.options.getViewDistance().getValue() * 16 * 2.0);
+                double radius = Math.max(48, client.options.getClampedViewDistance() * 16 * 1.5);
         Vec3d cam = camera.getPos();
 
         if (Config.SKYTYPE.enabled || Config.DARKSKY.enabled) {
